@@ -70,3 +70,4 @@ if project_home not in sys.path:
 from app import application
 ```
 # EscapetheMaze
+# EscapetheMaze
